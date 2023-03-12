@@ -1,1 +1,11 @@
 Estonian Medication Overview [prototype](https://www.figma.com/proto/FDY6XCdwqx8Rv7fBehD4Ej/TJT?page-id=0%3A1&node-id=283%3A1972&viewport=7532%2C1696%2C0.28&scaling=min-zoom&starting-point-node-id=451%3A21146&show-proto-sidebar=1&hide-ui=1)
+
+eHDSI eP functional requirements (data):
+ePrescription: [the page](https://webgate.ec.europa.eu/fpfis/wikis/pages/viewpage.action?spaceKey=EHDSI&title=06.01.+Create+the+MyHealth@EU+ePrescription%28s%29+content), [as pdf](https://github.com/IHE/pharm-mpd/files/10767138/EHDSI-888398310-170223-1421-126.pdf)
+
+eDispensation: [the page](https://webgate.ec.europa.eu/fpfis/wikis/display/EHDSI/07.01.+Create+the+MyHealth@EU+eDispensation+content), [as pdf](https://github.com/IHE/pharm-mpd/files/10767192/EHDSI-07.01.CreatetheMyHealth%40EUeDispensationcontent-170223-1428-130.pdf)
+
+PatientSummary: [the page](https://webgate.ec.europa.eu/fpfis/wikis/display/EHDSI/05.01.+Create+the+MyHealth@EU+Patient+Summary+content), [as pdf](https://github.com/IHE/pharm-mpd/files/10767181/EHDSI-05.01.CreatetheMyHealth%40EUPatientSummarycontent-170223-1427-128.pdf)
+
+CDA templates in ArtDecor: [ePrescription](https://art-decor.ehdsi.eu/publication/epSOS/epsos-html-20230118T153212/tmp-1.3.6.1.4.1.12559.11.10.1.3.1.1.1-2022-09-12T133927.html), [eDispensation](https://art-decor.ehdsi.eu/publication/epSOS/epsos-html-20230118T153212/tmp-1.3.6.1.4.1.12559.11.10.1.3.1.1.2-2022-09-12T133846.html), [Patient Summary](https://art-decor.ehdsi.eu/publication/epSOS/epsos-html-20230118T153212/tmp-1.3.6.1.4.1.12559.11.10.1.3.1.1.3-2022-09-12T134419.html)
+

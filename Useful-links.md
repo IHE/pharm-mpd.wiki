@@ -16,6 +16,8 @@ UNICOM ISO IDMP [Implementation Guide](https://build.fhir.org/ig/hl7-eu/unicom-i
 
 National FHIR eP/eD implementations:
 - [Ukraine](https://e-health-ua.atlassian.net/wiki/spaces/EH/pages/16837083159/ePrescription)
+- [Germany1](https://simplifier.net/spec-isik-medikation)
+- [Germany2](https://simplifier.net/erezept-medicationrequest-communication/~introduction)
 -----------
 
 All links related to Medication Overview are in [pharm-MEDO project wiki](https://github.com/IHE/pharm-medo/wiki/Useful-links).

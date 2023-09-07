@@ -18,6 +18,7 @@ National FHIR eP/eD implementations:
 - [Ukraine](https://e-health-ua.atlassian.net/wiki/spaces/EH/pages/16837083159/ePrescription)
 - [Germany1](https://simplifier.net/spec-isik-medikation)
 - [Germany2](https://simplifier.net/erezept-medicationrequest-communication/~introduction)
+- [Finland](https://simplifier.net/PrescriptionR4/~introduction)
 -----------
 
 All links related to Medication Overview are in [pharm-MEDO project wiki](https://github.com/IHE/pharm-medo/wiki/Useful-links).

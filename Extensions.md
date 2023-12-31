@@ -1,4 +1,6 @@
-## # Extension on Medication
+This page gives an overview of common extensions needed for Medication and MedicationRequest resources. Proposals are listed by logical model data elements, explanation and examples of European national and crossborder requirements/implementations are provided as justification for change request.
+
+## Extension on Medication
 
 ### Name of the medicinal product
 Name type and language

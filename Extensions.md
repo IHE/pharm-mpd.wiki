@@ -18,11 +18,28 @@ Name as a separate data element is needed as current implementations show it's e
 When defining the extension, crossborder and/or multilanguage implementations could be considered, and extra elements for refining name type and name language could be defined. This would also correspond to ISO IDMP.
 
 ### Product classification
+**Justification:**  
+Product classification is present in eHealth Network guidelines for ePrescription and eDispensation and it's used for WHO ATC classification of the product. It is already implemented in MyHealth@EU services as an independent data element in CDA: currently for ATC, but potentially for PhPID in the future.
+In national implementation of prescription and medication lists, product classification element is needed for a variety of different classifications, ATC being the most international one. One product may have several different classifications, all needed to be present at the same time. Therefore, the extension should be repeatable (sliceable).  
+
+**National implementations:**  
+Switzerland: ATC is expected under code.coding. ([link](https://build.fhir.org/ig/hl7ch/ch-emed/branches/master/StructureDefinition-ch-emed-medication.html)).
+Sweden: Multiple data elements are used that could be considered different classifications - for example "productType" under one complex extension (nllArticleInfo) or "narcoticClassification" under another complex extension (nllArticleRegulations). ATC is expected under code.coding. ([link](https://simplifier.net/swedishnationalmedicationlist/nllmedication))  
+Finland: Multiple simple extensions for different classifications - typeOfMedicinalProduct, CNSdrug. ATC is expected under code. ([link](https://simplifier.net/prescriptionr4/metadatamedicationv001))
+ 
+**Technical considerations:**  
+Using ATC in .code element is common practise but not in line with FHIR guidance for product information (https://build.fhir.org/product). Other categories are provided in extensions. For additional classification a data element (or common extension) like .classification or .category is needed. This should have a cardinality of 0..* to allow slicing and using multiple categories for one product. 
+
 ### Pharmaceutical dose form 
 (possibly extension needed for dose form type or different dose forms for one product)
+
 ### Unit of presentation
- (if used as an independent characteristic)
+Data element is present in eHealth Network guidelines for ePrescription and eDispensation
+Extension is only needed if used as an independent characteristic. Low priority.
+
 ### Package type (container)
+Package type (container type) is present in eHealth Network guidelines for ePrescription and eDispensation and it is implemented in MyHealth@EU services as an independent data element in CDA. However, it is a data element often dismissed by member states.
+
 ### Pack size
  (corresponds to totalAmount, but needed on different layers to describe pack size such as "5 vials of 3ml each"
 

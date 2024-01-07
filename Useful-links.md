@@ -20,6 +20,9 @@ National FHIR eP/eD implementations:
 - [Germany2](https://simplifier.net/erezept-medicationrequest-communication/~introduction)
 - [Finland](https://simplifier.net/PrescriptionR4/~introduction)
 - [Austria (mobile care)](https://fhir.hl7.at/r5-LinkedCare-ballot_2023_01/index.html)
+- [Cyprus](https://simplifier.net/ehealth4u/cyehrsdprescription)
+- [Finland](https://simplifier.net/prescriptionr4/metadatamedicationrequestv002)
+- [Sweden](https://simplifier.net/swedishnationalmedicationlist/nllmedicationrequest)
 -----------
 
 All links related to Medication Overview are in [pharm-MEDO project wiki](https://github.com/IHE/pharm-medo/wiki/Useful-links).

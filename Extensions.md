@@ -44,7 +44,7 @@ Package type (container type) is present in eHealth Network guidelines for ePres
 ### Pack size - containedQuantity
 
 **Justification:**  
-eHealth Network guidelines for [ePrescription](https://health.ec.europa.eu/system/files/2022-06/ehn_guidelines_eprescriptions_en.pdf#page=25)include data element Pack Size which is described as a class or a requirement rather than a single element. This means that the pack size should be described in a way that packages containing liquids in smaller containers or multiple different items should be modelled accordingly.  
+eHealth Network guidelines for [ePrescription](https://health.ec.europa.eu/system/files/2022-06/ehn_guidelines_eprescriptions_en.pdf#page=25) include data element Pack Size which is described as a class or a requirement rather than a single element. This means that the pack size should be described in a way that packages containing liquids in smaller containers or multiple different items should be modelled accordingly.  
 Overall pack size (number of items) corresponds to Medication.totalAmount. When the package contains multiple different items, layered modelling is needed.  
 In case of liquids totalAmount is needed to show the number of items (5 vials), but the size of each item is also needed (3ml vial) - thus, an extension 'containedQuantity' is needed on item level.  
 totalAmount does not match the European Medicines Agency's way of expressing Pack Size. It is worth considering if totalAmount should be repeatable to allow easier transformation from regulatory/registry information to clinical/logistical.

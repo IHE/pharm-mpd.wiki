@@ -26,9 +26,10 @@ In national implementation of prescription and medication lists, product classif
 * **Switzerland:** ATC is expected under code.coding. ([link](https://build.fhir.org/ig/hl7ch/ch-emed/branches/master/StructureDefinition-ch-emed-medication.html)).
 * **Sweden:** Multiple data elements are used that could be considered different classifications - for example "productType" under one complex extension (nllArticleInfo) or "narcoticClassification" under another complex extension (nllArticleRegulations). ATC is expected under code.coding. ([link](https://simplifier.net/swedishnationalmedicationlist/nllmedication))  
 * **Finland:** Multiple simple extensions for different classifications - typeOfMedicinalProduct, CNSdrug. ATC is expected under code. ([link](https://simplifier.net/prescriptionr4/metadatamedicationv001))
+* **New Zealand** ATC is a separate extension under Medication ([link](https://build.fhir.org/ig/HL7NZ/nzf/branches/main/StructureDefinition-NzfMedication.html)).
  
 **Technical considerations:**  
-Using ATC in .code element is common practise but not in line with FHIR guidance for product information (https://build.fhir.org/product). Other categories are provided in extensions. For additional classification a data element (or common extension) like .classification or .category is needed. This should have a cardinality of 0..* to allow slicing and using multiple categories for one product. 
+Using ATC in .code element is common practice but not in line with FHIR guidance for product information (https://build.fhir.org/product). Other categories are provided in extensions. For additional classification a data element (or common extension) like .classification or .category is needed. This should have a cardinality of 0..* to allow slicing and using multiple categories for one product. 
 
 ### Pharmaceutical dose form 
 (possibly extension needed for dose form type or different dose forms for one product)
@@ -50,7 +51,7 @@ totalAmount does not match the European Medicines Agency's way of expressing Pac
 
 **National implementations:**
 * **Estonia**: Size of contained manufactured item is defined as a simple extension ([link](https://simplifier.net/ee-tis/ee-tis-size-of-item)).
-
+* **New Zealand**: Complex extension on Medication that contains number of items and size of item ([link](https://build.fhir.org/ig/HL7NZ/nzf/branches/main/StructureDefinition-nzf-pack.html).
 
 
 ### Administration device 
@@ -61,5 +62,16 @@ totalAmount does not match the European Medicines Agency's way of expressing Pac
 
 ## Extension on MedicationRequest
 
-### Quantity of prescribed products 
-(number of packages or manufactured items of product).
+### Quantity of prescribed product 
+
+**Justification:**  
+Overall quantity of prescribed product is a requirement in [eHealth Network Guidelines for ePrescription and eDispensation](https://health.ec.europa.eu/system/files/2022-06/ehn_guidelines_eprescriptions_en.pdf#page=26). It is allowed to be number of packages or countable items or in mass/volume units. Depending on national legislation, this quantity may or may not be dispensed in one dispensation.
+Overall amount per prescription (not per dispensation) is also implemented in MyHealth@EU crossborder ePrescription.  
+
+**National implementations:**  
+
+* **Sweden:** [Complex extension](http://electronichealth.se/fhir/StructureDefinition/NLLTotalQuantity) containing total prescribed amount is extended from .dispenseRequest ([link](https://simplifier.net/swedishnationalmedicationlist/nllmedicationrequest))  
+* **Finland:** [Extension](http://resepti.kanta.fi/StructureDefinition/extension/totalAmount)for overall prescribed amount is under .dispenseRequest ([link](https://simplifier.net/prescriptionr4/metadatamedicationrequestv002)) 
+ 
+**Technical considerations:** 
+Occasionally prescribed amount is not expressed at all on request as it is meant to be calculated from the dosage. For implementations that only allow one dispensation per request, workaround can be used (number of fills = 1, overall prescribed amount = dispenable amount per dispense). 

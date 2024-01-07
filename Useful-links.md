@@ -16,9 +16,8 @@ UNICOM ISO IDMP [Implementation Guide](https://build.fhir.org/ig/hl7-eu/unicom-i
 
 National FHIR eP/eD implementations:
 - [Ukraine](https://e-health-ua.atlassian.net/wiki/spaces/EH/pages/16837083159/ePrescription)
-- [Germany1](https://simplifier.net/spec-isik-medikation)
-- [Germany2](https://simplifier.net/erezept-medicationrequest-communication/~introduction)
-- [Finland](https://simplifier.net/PrescriptionR4/~introduction)
+- [Germany1](https://simplifier.net/isik-medikation-v3/isikmedikationsverordnung)
+- [Germany2](https://simplifier.net/erezept-servicerequest/erp-service-request-medication-request)
 - [Austria (mobile care)](https://fhir.hl7.at/r5-LinkedCare-ballot_2023_01/index.html)
 - [Cyprus](https://simplifier.net/ehealth4u/cyehrsdprescription)
 - [Finland](https://simplifier.net/prescriptionr4/metadatamedicationrequestv002)

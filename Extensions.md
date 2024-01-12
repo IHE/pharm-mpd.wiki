@@ -14,7 +14,7 @@ Data element is present in [eHN guidelines for ePrescription](https://health.ec.
 * **Estonia**: product name is simple extension ([link](https://simplifier.net/ee-tis/ee-tis-medicinal-product-name)).
 
 **Technical considerations:**  
-Name as a separate data element is needed as current implementations show it's either used as an extension or in code.text where it can not always be considered the correct use of the data element. 
+Name as a separate data element is needed as current implementations show it's either used as an extension or in code.text where it can not always be considered the correct use of the data element. There is no indication in the Medication resource that the product name should appear under code.text, even though it's often provided as an advice in Zulip chat.
 When defining the extension, crossborder and/or multilanguage implementations could be considered, and extra elements for refining name type and name language could be defined. This would also correspond to ISO IDMP.
 
 ### Product classification

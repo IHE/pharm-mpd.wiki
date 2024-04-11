@@ -22,6 +22,7 @@ National FHIR eP/eD implementations:
 - [Cyprus](https://simplifier.net/ehealth4u/cyehrsdprescription)
 - [Finland](https://simplifier.net/prescriptionr4/metadatamedicationrequestv002)
 - [Sweden](https://simplifier.net/swedishnationalmedicationlist/nllmedicationrequest)
+- [Luxembourg](https://simplifier.net/guide/eprescriptionig?version=current)
 -----------
 
 All links related to Medication Overview are in [pharm-MEDO project wiki](https://github.com/IHE/pharm-medo/wiki/Useful-links).

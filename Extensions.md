@@ -1,12 +1,12 @@
 This page gives an overview of common extensions needed for Medication and MedicationRequest resources. Explanation and examples of European national and crossborder requirements/implementations are provided as justification for change request. National implementations are mostly of ePrescription or Medication List, as the latter is usually more or less dependent on national ePrescription system.
 
 ## List of HL7 Jira tickets created by MPD group:
-https://jira.hl7.org/browse/FHIR-45874 - Add classification (marked Resolved, but the resolution is conflicting with 46066)
-https://jira.hl7.org/browse/FHIR-46066 - Information request regarding classification (marked triaged, needs followup)
-https://jira.hl7.org/browse/FHIR-46408 - Combination package representation in Medication resource
-https://jira.hl7.org/browse/FHIR-46413 - Medication extension for additional characteristics
-https://jira.hl7.org/browse/FHIR-46414 - Medication.definition - add reference options to definitional resources
-https://jira.hl7.org/browse/FHIR-45876 - Medication name
+https://jira.hl7.org/browse/FHIR-45874 - Add classification (marked Resolved, but the resolution is conflicting with 46066)  
+https://jira.hl7.org/browse/FHIR-46066 - Information request regarding classification (marked triaged, needs followup)  
+https://jira.hl7.org/browse/FHIR-46408 - Combination package representation in Medication resource  
+https://jira.hl7.org/browse/FHIR-46413 - Medication extension for additional characteristics  
+https://jira.hl7.org/browse/FHIR-46414 - Medication.definition - add reference options to definitional resources  
+https://jira.hl7.org/browse/FHIR-45876 - Medication name  
 
 
 ## Extension on Medication

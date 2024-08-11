@@ -8,6 +8,7 @@ https://jira.hl7.org/browse/FHIR-46413 - Medication characteristics
 https://jira.hl7.org/browse/FHIR-46414 - Medication.definition - add reference options to definitional resources  
 https://jira.hl7.org/browse/FHIR-45876 - Medication name  
 https://jira.hl7.org/browse/FHIR-46416 - Medication size of item
+https://jira.hl7.org/browse/FHIR-46607 - Ingredient role/type vs isActive
 
 ## Extension on Medication
 
